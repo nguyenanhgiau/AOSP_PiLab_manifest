@@ -1,20 +1,21 @@
-# GloDroid+
-GloDroid+ is an AOSP for the Raspberry Pi, specifically designed for research, testing, and hardware prototyping for Android Platform Engineers.
+# AOSP-PiLab
+**AOSP-PiLab** is an AOSP distribution for the Raspberry Pi, specifically designed for research, testing, and hardware prototyping for Android Platform Engineers.
 
 The Raspberry Pi is an accessible hardware platform with a vast, dynamic support community, possessing sufficient processing power to seamlessly run the Android operating system.
 
-This project is the combination of two open-source repositories: GloDroid and Raspberry-vanilla. The GloDroid+ eliminated existing drawbacks while inheriting the technical excellence of both original projects:
-* Full support for U-Boot as the Bootloader.
-* Integrated Recovery environment and Fastbootd.
-* Support for Super Partitions (Dynamic Partitions) architecture.
-* A clean, modular codebase architecture that is easy to maintain and expand for custom hardware development.
+Built on top of the solid hardware enablement foundation of **Raspberry Vanilla** (and inspired by **GloDroid**'s boot architecture), AOSP-PiLab extends Raspberry Vanilla with standard Android system-level features such as:
+- Full support for **U-Boot** as the Bootloader.
+- Integrated **Recovery** environment and **fastbootd**.
+- Support for **Super Partitions** (Dynamic Partitions) and GKI modular kernel layouts (`vendor_boot` / `vendor_dlkm`).
+- Android Verified Boot (**AVB**) and **SELinux Enforcing** mode.
+- A clean, modular codebase architecture that is easy to maintain and expand for custom hardware development (e.g., custom kernel drivers and AIDL HALs).
 
 # Acknowledgements & License
 This project is heavily based on the outstanding work of two upstream projects:
+* [Raspberry Vanilla](https://github.com/raspberry-vanilla/android_local_manifest)
 * [GloDroid](https://github.com/GloDroidCommunity/raspberry-pi)
-* [Raspberry-vanilla](https://github.com/raspberry-vanilla/android_local_manifest)
 
-GloDroid+ does not claim ownership of the original codebases. All modifications and integrated source codes strictly inherit the respective open-source licenses of their original upstream projects (primarily the Apache License 2.0 for AOSP components and GNU GPLv2 for Kernel/U-Boot components). Please refer to the specific repositories for detailed licensing information.
+AOSP-PiLab does not claim ownership of the original codebases. All modifications and integrated source codes strictly inherit the respective open-source licenses of their original upstream projects (primarily the Apache License 2.0 for AOSP components and GNU GPLv2 for Kernel/U-Boot components). Please refer to the specific repositories for detailed licensing information.
 
 ***
 
