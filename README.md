@@ -32,8 +32,9 @@ sudo apt-get install dosfstools e2fsprogs fdisk kpartx mtools rsync
 3. Initialize the repo:
 
 ```bash
-mkdir Glodroid && cd Glodroid
-repo init --depth=1 -u https://github.com/nguyenanhgiau/GloDroidPlus_manifest.git -b release -m glodroidplus_v17.0.0.xml --git-lfs
+mkdir AOSP_PiLab && cd AOSP_PiLab
+repo init --depth=1 -u https://android.googlesource.com/platform/manifest -b android-17.0.0_r1 -m default.xml --git-lfs
+git clone https://github.com/nguyenanhgiau/AOSP_PiLab_manifest.git -b glodroid-a17 .repo/local_manifests
 ```
 You can specify a release tag instead of the release branch (e.g. `-b glodroidplus_v17.0.0`)
 
@@ -63,6 +64,10 @@ lunch rpi4-aosp_current-userdebug
 make images -j$(nproc) # The output will be generated at $OUT/images.tar.gz
 make sdcard -j$(nproc) # The output will be generated at $OUT/sdcard.img
 ```
+
+Build the Android kernel (optional):
+
+Look into [Android kernel build instructions](https://github.com/nguyenanhgiau/AOSP_PiLab_kernel_manifest)
 
 ## How to Flash an Image to an RPi 4 Device (Choose One of the Methods Below)
 
