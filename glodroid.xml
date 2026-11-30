@@ -54,4 +54,7 @@
 
   <remove-project name="platform/system/core" />
   <project path="system/core" remote="mygitlab" name="system/core" groups="glodroid" revision="glodroid-a17" />
+
+  <remove-project name="platform/packages/modules/Bluetooth" />
+  <project path="packages/modules/Bluetooth" remote="mygitlab" name="packages/modules/Bluetooth.git" groups="glodroid" revision="glodroid-a17" />
 </manifest>
