@@ -15,7 +15,7 @@
   <!-- Graphics -->
   <remove-project name="platform/external/drm_hwcomposer" />
   <remove-project name="platform/external/minigbm" />
-  <project path="external/drm_hwcomposer" name="raspberry-vanilla/android_external_drm_hwcomposer" remote="github" groups="glodroid" revision="android-17.0" />
+  <project path="external/drm_hwcomposer" name="external/drm_hwcomposer.git" remote="mygitlab" groups="glodroid" revision="glodroid-a17" />
   <project path="external/mesa3d-rpi" remote="mygitlab" name="external/mesa3d"         groups="glodroid" revision="glodroid-a17" />
   <project path="external/minigbm" name="raspberry-vanilla/android_external_minigbm" remote="github" groups="glodroid" revision="android-17.0" />
 
@@ -27,7 +27,7 @@
 
   <!-- video codecs components (vendor) -->
   <remove-project name="platform/external/libudev-zero" />
-  <project path="external/ffmpeg" name="raspberry-vanilla/android_external_ffmpeg" remote="github" revision="android-17.0" />
+  <project path="external/ffmpeg" name="external/ffmpeg.git" remote="mygitlab" revision="glodroid-a17" />
   <project path="external/ffmpeg_codec2" name="raspberry-vanilla/android_external_ffmpeg_codec2" remote="github" revision="android-17.0" />
   <project path="external/libudev-zero" name="external/libudev-zero" remote="mygitlab" groups="glodroid" revision="glodroid-a17" />
 
