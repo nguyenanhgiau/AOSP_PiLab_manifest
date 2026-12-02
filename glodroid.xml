@@ -8,6 +8,9 @@
   <project path="device/brcm/rpi4" remote="mygitlab" name="device/glodroid" groups="glodroid" revision="glodroid-a17" />
   <project path="glodroid/apks"                   remote="mygitlab" name="glodroid/apks" groups="glodroid" revision="glodroid-a17" />
 
+  <remove-project name="platform/bootable/recovery" />
+  <project path="bootable/recovery" name="bootable/recovery" remote="mygitlab" groups="glodroid" revision="glodroid-a17" />
+
   <!-- Audio -->
   <project path="external/alsa-lib" name="raspberry-vanilla/android_external_alsa-lib" remote="github" revision="android-17.0" />
   <project path="external/alsa-utils" name="raspberry-vanilla/android_external_alsa-utils" remote="github" revision="android-17.0" />
