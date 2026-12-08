@@ -60,4 +60,7 @@
 
   <remove-project name="platform/packages/modules/Bluetooth" />
   <project path="packages/modules/Bluetooth" remote="mygitlab" name="packages/modules/Bluetooth.git" groups="glodroid" revision="glodroid-a17" />
+
+  <!-- secure-boot -->
+  <project path="external/rpi-eeprom" remote="github" name="raspberrypi/rpi-eeprom" groups="glodroid" revision="refs/tags/v2026.12.02-2712" />
 </manifest>
