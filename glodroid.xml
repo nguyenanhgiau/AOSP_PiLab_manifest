@@ -20,7 +20,7 @@
   <remove-project name="platform/external/minigbm" />
   <project path="external/drm_hwcomposer" name="external/drm_hwcomposer.git" remote="mygitlab" groups="glodroid" revision="glodroid-a17" />
   <project path="external/mesa3d-rpi" remote="mygitlab" name="external/mesa3d"         groups="glodroid" revision="glodroid-a17" />
-  <project path="external/minigbm" name="raspberry-vanilla/android_external_minigbm" remote="github" groups="glodroid" revision="android-17.0" />
+  <project path="external/minigbm" name="external/minigbm" remote="mygitlab" groups="glodroid" revision="glodroid-a17" />
 
   <!-- camera components (vendor) -->
   <remove-project name="platform/external/libcamera" />
